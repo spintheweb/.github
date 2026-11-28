@@ -52,7 +52,7 @@ The public project is organized across five repositories:
 ## Selected technologies
 - [Node](https://nodejs.org/)
 - [Ace Editor](https://ace.c9.io/)
-- [Summernote](https://summernote.org/)
+- [Quill](https://quilljs.com/)
 - [D3.js](https://d3js.org/)
 - [Ollama](https://ollama.com/) (optional, for the local Studio assistant)
 
