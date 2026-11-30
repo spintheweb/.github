@@ -3,7 +3,6 @@
 [![WIP](https://img.shields.io/badge/status-WIP-yellow)](https://github.com/spintheweb/project)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Book Latest Release](https://img.shields.io/github/v/release/spintheweb/book?label=book)](https://github.com/spintheweb/book/releases)
-[![Webspinner Latest Release](https://img.shields.io/github/v/release/spintheweb/webspinner?label=webspinner)](https://github.com/spintheweb/webspinner/releases)
 ![Contributors Wanted](https://img.shields.io/badge/contributors-wanted-brightgreen)
 
 Spin the Web is an open-source project for building web portals. It includes WBOL, a language for describing a portal, and Webspinner, a runtime that turns a Webbase into a working site. The project focuses on connecting an organization's content and services with existing systems rather than replacing them.
@@ -22,7 +21,7 @@ See the [contributing guide](https://github.com/spintheweb/project?tab=contribut
 
 ## Our Workspace
 
-The public project is organized across five repositories:
+The project is organized across five repositories, some of which are private:
 
 - **[schemas](https://github.com/spintheweb/schemas)**  
   _WBOL schemas:_ Define the **Webbase Ontology Language (WBOL)**, used to describe portal structure and features.
@@ -31,7 +30,7 @@ The public project is organized across five repositories:
   _Documentation:_ A book about WBOL, Webspinner, Studio, and building web portals.
 
 - **[webspinner](https://github.com/spintheweb/webspinner)**  
-  _WBOL runtime:_ Reads Webbase models and renders them as working portals, connecting portal elements to data and services.
+  _WBOL runtime:_ Reads Webbase models and renders them as working portals, connecting portal elements to data and services. The repository is private; to request access, contact [info@spintheweb.org](mailto:info@spintheweb.org).
 
 - **[assistant](https://github.com/spintheweb/assistant)** — _Studio assistant:_ An optional local Ollama assistant for Spin the Web Studio that can suggest limited edits to existing Webbase elements. Developers review changes before saving.
 
