@@ -30,7 +30,7 @@ The project is organized across five repositories, some of which are private:
   _Documentation:_ A book about WBOL, Webspinner, Studio, and building web portals.
 
 - **[webspinner](https://github.com/spintheweb/webspinner)**  
-  _WBOL runtime:_ Reads Webbase models and renders them as working portals, connecting portal elements to data and services. The repository is private; to request access, contact [info@spintheweb.org](mailto:info@spintheweb.org).
+  _WBOL runtime:_ Reads Webbase models and renders them as working portals, connecting portal elements to data and services. It includes **Spin the Web Studio**, a webbaselet that demonstrates the project's capabilities and serves as a lab for exploring and testing Webspinner. The repository is private; to request access, contact [info@spintheweb.org](mailto:info@spintheweb.org).
 
 - **[assistant](https://github.com/spintheweb/assistant)** — _Studio assistant:_ An optional local Ollama assistant for Spin the Web Studio that can suggest limited edits to existing Webbase elements. Developers review changes before saving.
 
