@@ -21,7 +21,7 @@ See the [contributing guide](https://github.com/spintheweb/project?tab=contribut
 
 ## Our Workspace
 
-The project is organized across five repositories, some of which are private:
+The project is organized across six repositories, some of which are private:
 
 - **[schemas](https://github.com/spintheweb/schemas)**  
   _WBOL schemas:_ Define the **Webbase Ontology Language (WBOL)**, used to describe portal structure and features.
@@ -33,6 +33,8 @@ The project is organized across five repositories, some of which are private:
   _WBOL runtime:_ Reads Webbase models and renders them as working portals, connecting portal elements to data and services. It includes **Spin the Web Studio**, a webbaselet that demonstrates the project's capabilities and serves as a lab for exploring and testing Webspinner. The repository is private; to request access, contact [info@spintheweb.org](mailto:info@spintheweb.org).
 
 - **[assistant](https://github.com/spintheweb/assistant)** — _Studio assistant:_ An optional local Ollama assistant for Spin the Web Studio that can suggest limited edits to existing Webbase elements. Developers review changes before saving.
+
+- **[training](https://github.com/spintheweb/training)** — _Assistant training corpus:_ Curated WBOL/WBLL knowledge cards, datasets, and evaluation material used to ground and fine-tune the Studio assistant. The repository is private.
 
 - **[project](https://github.com/spintheweb/project)**  
   _Project information:_ Governance, contributing, and community coordination.
