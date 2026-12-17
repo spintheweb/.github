@@ -38,6 +38,8 @@ The project is developed across these core repositories, some of which are priva
 
 - **[training](https://github.com/spintheweb/training)** — _Assistant training corpus:_ Curated WBOL/WBLL knowledge cards, datasets, and evaluation material used to ground and fine-tune the Studio assistant. The repository is private.
 
+- **[migration](https://github.com/spintheweb/migration)** — _eSite migration:_ Tooling and documentation to migrate legacy KeyVisions eSite (`WBDL` / SQL Server) portals to Spin the Web (`webbase.wbol`, `users.json`, `connectors.json`). The repository is private.
+
 - **[project](https://github.com/spintheweb/project)**  
   _Project information:_ Governance, contributing, and community coordination.
 
