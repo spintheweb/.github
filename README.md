@@ -1,6 +1,6 @@
 # Spin the Web Project
 
-This is the organization-level repository for the Spin the Web Project.
+Organization-level repository for the Spin the Web Project.
 
 ## Canonical Documents
 
@@ -10,4 +10,4 @@ This is the organization-level repository for the Spin the Web Project.
 - [Mission Statement](https://github.com/spintheweb/project/blob/main/MISSION.md)
 - [Governance Model](https://github.com/spintheweb/project/blob/main/GOVERNANCE.md)
 
-> Spin the Web Project — open-source specifications and runtime for declarative web portals.
+> Spin the Web Project — open-source specifications and runtime for systems orchestration through portals.

@@ -1,64 +1,48 @@
 # Spin the Web
 
-[![WIP](https://img.shields.io/badge/status-WIP-yellow)](https://github.com/spintheweb/project)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![Version](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/spintheweb/webspinner)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](https://www.gnu.org/licenses/agpl-3.0.en.html)
 [![Book Latest Release](https://img.shields.io/github/v/release/spintheweb/book?label=book)](https://github.com/spintheweb/book/releases)
 ![Contributors Wanted](https://img.shields.io/badge/contributors-wanted-brightgreen)
 
-Spin the Web is an open-source project for building web portals. It includes WBOL, a language for describing a portal, and Webspinner, a runtime that turns a Webbase into a working site. The project focuses on connecting an organization's content and services with existing systems rather than replacing them.
+Spin the Web is an open-source project for **systems orchestration through portals**. It defines **WBOL** (Webbase Ontology Language), a declarative XML specification for portal structure, access control, governance metadata, and connector bindings, paired with **Webspinner**, a Node.js runtime that executes a Webbase as a live portal. Autonomous legacy, SaaS, and AI-built systems stay decoupled behind connectors while the portal coordinates their interfaces, roles, and workflows.
 
-[Read the project mission](https://github.com/spintheweb/project/blob/main/MISSION.md) and [roadmap](https://github.com/spintheweb/project/blob/main/ROADMAP.md).
+See the [project mission](https://github.com/spintheweb/project/blob/main/MISSION.md) and [roadmap](https://github.com/spintheweb/project/blob/main/ROADMAP.md).
 
 ---
 
-**Contributions are welcome.** Help with code, design, documentation, testing, or community work is appreciated.
-
-See the [contributing guide](https://github.com/spintheweb/project?tab=contributing-ov-file#), [code of conduct](https://github.com/spintheweb/project?tab=coc-ov-file#), and [governance documents](https://github.com/spintheweb/project/blob/main/GOVERNANCE.md).
+Contributions across runtime engineering, schemas, webbaselets, security, documentation, and testing are welcome. See [CONTRIBUTING.md](https://github.com/spintheweb/project?tab=contributing-ov-file#), [CODE_OF_CONDUCT.md](https://github.com/spintheweb/project?tab=coc-ov-file#), and [GOVERNANCE.md](https://github.com/spintheweb/project/blob/main/GOVERNANCE.md).
 
 ---
 
 ![Spin the Web Banner](https://raw.githubusercontent.com/spintheweb/.github/main/profile/banner.png)
 
-## Our Workspace
+## Repositories
 
-The project is developed across these core repositories, some of which are private:
+- **[schemas](https://github.com/spintheweb/schemas)** — `WBOL 1.1` XML Schema (`wbol.xsd`) defining portal structure, localization, visibility roles, and referential integrity.
+- **[webspinner](https://github.com/spintheweb/webspinner)** — Node.js runtime (`v1.0.0`) that executes WBOL Webbase models as portals, connects elements to external backends, enforces role-based visibility (RBV), exposes read-only `stw.agent.v1` governance blueprints, and ships the built-in `Common` and `Studio` webbaselets.
+- **[webbaselets](https://github.com/spintheweb/webbaselets)** — Public catalog of reusable domain WBOL modules (e.g., `Calibration.wbol`, `BPMS.wbol` stub) linked into host portals. `Common` and `Studio` are project-managed built-in webbaselets maintained in `webspinner`.
+- **[assistant](https://github.com/spintheweb/assistant)** — Optional loopback Studio assistant supporting the Gemini Interactions API v1 and local Ollama. Generates review-before-save proposals without direct access to Webbase files, live database rows, or credentials.
+- **[training](https://github.com/spintheweb/training)** — Private corpus of verified WBOL/WBLL knowledge cards, datasets, and evaluation scripts for the Studio assistant.
+- **[migration](https://github.com/spintheweb/migration)** — Deterministic ETL tooling converting legacy KeyVisions eSite databases/exports into validated WBOL `1.1`, `users.json`, and `connectors.json`.
+- **[book](https://github.com/spintheweb/book)** — Architectural and reference documentation for WBOL, Webspinner, and Studio.
+- **[project](https://github.com/spintheweb/project)** — Mission, roadmap, governance, and contributor guidelines.
 
-- **[schemas](https://github.com/spintheweb/schemas)**  
-  _WBOL schemas:_ Define the **Webbase Ontology Language (WBOL)**, used to describe portal structure and features.
+## Licensing
 
-- **[book](https://github.com/spintheweb/book)**  
-  _Documentation:_ A book about WBOL, Webspinner, Studio, and building web portals.
-
-- **[webspinner](https://github.com/spintheweb/webspinner)**  
-  _WBOL runtime:_ Reads Webbase models and renders them as working portals, connecting portal elements to data and services. It includes **Spin the Web Studio**, a webbaselet that demonstrates the project's capabilities and serves as a lab for exploring and testing Webspinner. The repository is private; to request access, contact [info@spintheweb.org](mailto:info@spintheweb.org).
-
-- **[webbaselets](https://github.com/spintheweb/webbaselets)** — _Reusable WBOL modules:_ The public collection aims to grow to include business-domain webbaselets such as CRM, ERP, MRP, BPMS, MES, HR, and QC, designed to be linked into portal webbases. Common and Studio remain private in Webspinner.
-
-- **[assistant](https://github.com/spintheweb/assistant)** — _Studio assistant:_ An optional local Ollama assistant for Spin the Web Studio that can suggest limited edits to existing Webbase elements. Developers review changes before saving.
-
-- **[training](https://github.com/spintheweb/training)** — _Assistant training corpus:_ Curated WBOL/WBLL knowledge cards, datasets, and evaluation material used to ground and fine-tune the Studio assistant. The repository is private.
-
-- **[migration](https://github.com/spintheweb/migration)** — _eSite migration:_ Tooling and documentation to migrate legacy KeyVisions eSite (`WBDL` / SQL Server) portals to Spin the Web (`webbase.wbol`, `users.json`, `connectors.json`).
-
-- **[project](https://github.com/spintheweb/project)**  
-  _Project information:_ Governance, contributing, and community coordination.
-
----
+- **Runtime & tooling (`webspinner`, `assistant`, `migration`, `training`):** [GNU AGPLv3 (`AGPL-3.0-or-later`)](https://www.gnu.org/licenses/agpl-3.0.en.html) — stays 100% open source; modifications distributed or offered over a network must share their source under the same license.
+- **Specifications & reusable modules (`schemas`, `webbaselets`):** [Apache-2.0](https://opensource.org/licenses/Apache-2.0).
+- **Book & project documentation (`book`, `project`):** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Get Involved
 
-- Visit our website: [spintheweb.org](https://spintheweb.org)
-- Visit our labs: [labs.spintheweb.org](https://labs.spintheweb.org)
-- Contact us: [info@spintheweb.org](mailto:info@spintheweb.org)
-- Learn more in the [Spin the Web book](https://github.com/spintheweb/book).
+- Website: [spintheweb.org](https://spintheweb.org)
+- Labs: [labs.spintheweb.org](https://labs.spintheweb.org)
+- Contact: [info@spintheweb.org](mailto:info@spintheweb.org)
+- Book: [spintheweb/book](https://github.com/spintheweb/book)
 
----
+## Selected Technologies
 
-## Selected technologies
-- [Node](https://nodejs.org/)
-- [Ace Editor](https://ace.c9.io/)
-- [Quill](https://quilljs.com/)
-- [D3.js](https://d3js.org/)
-- [Ollama](https://ollama.com/) (optional, for the local Studio assistant)
-
-*Thanks for taking a look at Spin the Web.*
+- [Node.js](https://nodejs.org/) (`>=22.18`)
+- [Ace Editor](https://ace.c9.io/), [Quill](https://quilljs.com/), [D3.js](https://d3js.org/)
+- Optional AI providers: [Gemini Interactions API](https://ai.google.dev/) / [Ollama](https://ollama.com/)
