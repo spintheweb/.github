@@ -1,5 +1,6 @@
 # Spin the Web
 
+[![WIP](https://img.shields.io/badge/status-WIP-yellow)](https://github.com/spintheweb/webspinner)
 [![Version](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/spintheweb/webspinner)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](https://www.gnu.org/licenses/agpl-3.0.en.html)
 
