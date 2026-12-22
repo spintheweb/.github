@@ -6,9 +6,7 @@
 
 Spin the Web is an open-source project for **systems orchestration through portals**. It defines **WBOL** (Webbase Ontology Language), a declarative XML specification for portal structure, access control, governance metadata, and connector bindings, paired with **Webspinner**, a Node.js runtime that executes a Webbase as a live portal. Autonomous legacy, SaaS, and AI-built systems stay decoupled behind connectors while the portal coordinates their interfaces, roles, and workflows.
 
-See the [project mission](https://github.com/spintheweb/project/blob/main/MISSION.md) and [roadmap](https://github.com/spintheweb/project/blob/main/ROADMAP.md).
-
-Visit the [labs](https://labs.spintheweb.org).
+See the [project mission](https://github.com/spintheweb/project/blob/main/MISSION.md) and [roadmap](https://github.com/spintheweb/project/blob/main/ROADMAP.md) and visit the [labs](https://labs.spintheweb.org).
 
 ---
 
