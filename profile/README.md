@@ -8,7 +8,7 @@ Spin the Web is an open-source project for **systems orchestration through porta
 
 See the [project mission](https://github.com/spintheweb/project/blob/main/MISSION.md) and [roadmap](https://github.com/spintheweb/project/blob/main/ROADMAP.md).
 
-Visit the [labs](https://labs.spintheweb.org) 
+Visit the [labs](https://labs.spintheweb.org).
 
 ---
 
