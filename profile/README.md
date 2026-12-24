@@ -6,6 +6,10 @@
 
 Spin the Web is an open-source project for **systems orchestration through portals**. It defines **WBOL** (Webbase Ontology Language), a declarative XML specification for portal structure, access control, governance metadata, and connector bindings, paired with **Webspinner**, a Node.js runtime that executes a Webbase as a live portal. Autonomous legacy, SaaS, and AI-built systems stay decoupled behind connectors while the portal coordinates their interfaces, roles, and workflows.
 
+Spin the Web is a **Copilot Assisted** project: GitHub Copilot supports
+development, while architectural authority and project decisions remain
+human-controlled. See the [project governance policy](https://github.com/spintheweb/project/blob/main/GOVERNANCE.md#copilot-assisted-development).
+
 See the [project mission](https://github.com/spintheweb/project/blob/main/MISSION.md) and [roadmap](https://github.com/spintheweb/project/blob/main/ROADMAP.md) and visit the [labs](https://labs.spintheweb.org).
 
 ---
@@ -44,4 +48,4 @@ Contributions across runtime engineering, schemas, webbaselets, security, docume
 
 - [Node.js](https://nodejs.org/) (`>=22.18`)
 - [Ace Editor](https://ace.c9.io/), [Quill](https://quilljs.com/), [D3.js](https://d3js.org/)
-- Optional AI providers: [Gemini Interactions API](https://ai.google.dev/) / [Ollama](https://ollama.com/)
+- Studio Assistant providers: [Gemini Interactions API](https://ai.google.dev/) / [Ollama](https://ollama.com/)
