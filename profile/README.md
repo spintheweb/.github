@@ -24,7 +24,7 @@ Contributions across runtime engineering, schemas, webbaselets, security, docume
 
 - **[schemas](https://github.com/spintheweb/schemas)** — `WBOL 1.1` XML Schema (`wbol.xsd`) defining portal structure, localization, visibility roles, and referential integrity.
 - **[webspinner](https://github.com/spintheweb/webspinner)** — Node.js runtime (`v1.0.0`) that executes WBOL Webbase models as portals, connects elements to external backends, enforces role-based visibility (RBV), exposes read-only `stw.agent.v1` governance blueprints, and ships the built-in `Common` and `Studio` webbaselets.
-- **[webbaselets](https://github.com/spintheweb/webbaselets)** — Public catalog of reusable domain WBOL modules (e.g., `Calibration.wbol`, `BPMS.wbol` stub) linked into host portals. `Common` and `Studio` are project-managed built-in webbaselets maintained in `webspinner`.
+- **[webbaselets](https://github.com/spintheweb/webbaselets)** — Public catalog of reusable domain WBOL modules (e.g., `Calibration.wbol`) linked into host portals. `Common` and `Studio` are project-managed built-in webbaselets maintained in `webspinner`.
 - **[assistant](https://github.com/spintheweb/assistant)** — Optional loopback Studio assistant supporting the Gemini Interactions API v1 and local Ollama. Generates review-before-save proposals without direct access to Webbase files, live database rows, or credentials.
 - **[training](https://github.com/spintheweb/training)** — Private corpus of verified WBOL/WBLL knowledge cards, datasets, and evaluation scripts for the Studio assistant.
 - **[migration](https://github.com/spintheweb/migration)** — Deterministic ETL tooling converting legacy KeyVisions eSite databases/exports into validated WBOL `1.1`, `users.json`, and `connectors.json`.
@@ -33,9 +33,10 @@ Contributions across runtime engineering, schemas, webbaselets, security, docume
 
 ## Licensing
 
-- **Runtime & tooling (`webspinner`, `assistant`, `migration`, `training`):** [GNU AGPLv3 (`AGPL-3.0-or-later`)](https://www.gnu.org/licenses/agpl-3.0.en.html) — stays 100% open source; modifications distributed or offered over a network must share their source under the same license.
-- **Specifications & reusable modules (`schemas`, `webbaselets`):** [Apache-2.0](https://opensource.org/licenses/Apache-2.0).
+- **Runtime & tooling (`webspinner`, `assistant`, `migration`):** [GNU AGPLv3 (`AGPL-3.0-or-later`)](https://www.gnu.org/licenses/agpl-3.0.en.html) — stays 100% open source; modifications distributed or offered over a network must share their source under the same license.
+- **Specifications, reusable modules & org config (`schemas`, `webbaselets`, `.github`):** [Apache-2.0](https://opensource.org/licenses/Apache-2.0).
 - **Book & project documentation (`book`, `project`):** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Private training corpus (`training`):** Proprietary (all rights reserved; not for redistribution).
 
 ## Get Involved
 
