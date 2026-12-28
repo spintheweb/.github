@@ -8,14 +8,10 @@ Spin the Web is an open-source project for **systems orchestration through porta
 Spin the Web is a **Copilot Assisted** project: GitHub Copilot supports
 development, while architectural authority and project decisions remain
 human-controlled. See the [project governance policy](https://github.com/spintheweb/project/blob/main/GOVERNANCE.md#copilot-assisted-development).
-
-See the [project mission](https://github.com/spintheweb/project/blob/main/MISSION.md) and [roadmap](https://github.com/spintheweb/project/blob/main/ROADMAP.md).
-
----
+See the [project mission](https://github.com/spintheweb/project/blob/main/MISSION.md)
+and [roadmap](https://github.com/spintheweb/project/blob/main/ROADMAP.md).
 
 Contributions across runtime engineering, schemas, webbaselets, security, documentation, and testing are welcome. See [CONTRIBUTING.md](https://github.com/spintheweb/project/blob/main/CONTRIBUTING.md), [CODE_OF_CONDUCT.md](https://github.com/spintheweb/project/blob/main/CODE_OF_CONDUCT.md), and [GOVERNANCE.md](https://github.com/spintheweb/project/blob/main/GOVERNANCE.md).
-
----
 
 ## Resources
 
@@ -45,7 +41,7 @@ Contributions across runtime engineering, schemas, webbaselets, security, docume
 - **Book & project documentation (`book`, `project`):** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Private training corpus (`training`):** Proprietary (all rights reserved; not for redistribution).
 
-## Selected Technologies
+## Technologies
 
 - [Node.js](https://nodejs.org/) (`>=22.18`)
 - [Ace Editor](https://ace.c9.io/), [Quill](https://quilljs.com/), [D3.js](https://d3js.org/)
