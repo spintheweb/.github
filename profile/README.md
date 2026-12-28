@@ -5,6 +5,13 @@
 
 Spin the Web is an open-source project for **systems orchestration through portals**. It defines **WBOL** (Webbase Ontology Language), a declarative XML specification for portal structure, access control, governance metadata, and connector bindings, paired with **Webspinner**, a Node.js runtime that executes a Webbase as a live portal. Autonomous legacy, SaaS, and AI-built systems stay decoupled behind connectors while the portal coordinates their interfaces, roles, and workflows.
 
+- Website: [spintheweb.org](https://spintheweb.org)
+- Labs: [labs.spintheweb.org](https://labs.spintheweb.org)
+- Book: [spintheweb/book](https://spintheweb.github.io/book/SpinTheWeb.pdf)
+- Releases: [webspinner](https://github.com/spintheweb/webspinner/releases)
+
+![Spin the Web Banner](https://raw.githubusercontent.com/spintheweb/.github/main/profile/banner.png)
+
 Spin the Web is a **Copilot Assisted** project: GitHub Copilot supports
 development, while architectural authority and project decisions remain
 human-controlled. See the [project governance policy](https://github.com/spintheweb/project/blob/main/GOVERNANCE.md#copilot-assisted-development).
@@ -12,16 +19,6 @@ See the [project mission](https://github.com/spintheweb/project/blob/main/MISSIO
 and [roadmap](https://github.com/spintheweb/project/blob/main/ROADMAP.md).
 
 Contributions across runtime engineering, schemas, webbaselets, security, documentation, and testing are welcome. See [CONTRIBUTING.md](https://github.com/spintheweb/project/blob/main/CONTRIBUTING.md), [CODE_OF_CONDUCT.md](https://github.com/spintheweb/project/blob/main/CODE_OF_CONDUCT.md), and [GOVERNANCE.md](https://github.com/spintheweb/project/blob/main/GOVERNANCE.md).
-
-## Resources
-
-- Website: [spintheweb.org](https://spintheweb.org)
-- Labs: [labs.spintheweb.org](https://labs.spintheweb.org)
-- Book: [spintheweb/book](https://spintheweb.github.io/book/SpinTheWeb.pdf)
-- Releases: [webspinner](https://github.com/spintheweb/webspinner/releases)
-
-
-![Spin the Web Banner](https://raw.githubusercontent.com/spintheweb/.github/main/profile/banner.png)
 
 ## Repositories
 
